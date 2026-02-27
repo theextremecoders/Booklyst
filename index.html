@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <script>/* apply saved theme on first paint */(function(){try{var t=localStorage.getItem('booklyst:theme');var dark=t==='coffee'||(t!=='caramellatte'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);var theme=dark?'coffee':'caramellatte';document.documentElement.setAttribute('data-theme',theme);if(dark)document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',dark?'#1a1209':'#fffaf7')}catch(e){}})();</script>    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="shortcut icon" href="/favicon.svg" />    <title>Booklyst — Discover books you’ll love</title>
+  </head>
+  <body class="antialiased bg-base-200 text-base-content min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
